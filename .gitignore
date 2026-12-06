@@ -1,0 +1,9 @@
+.venv/
+node_modules/
+__pycache__/
+work/
+site/dist/
+*.audio.wav
+.DS_Store
+out/
+site/tsconfig.tsbuildinfo
