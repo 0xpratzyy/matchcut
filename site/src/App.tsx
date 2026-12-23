@@ -95,7 +95,7 @@ function Hero() {
       <div>
         <p className="kicker"><i /> Free skill for Claude Code</p>
         <h1>Every word, a different real page. <span>Locked to one spot.</span></h1>
-        <p className="lede">Type a sentence. Matchcut finds each word in a headline on a different corner of the web, pins it to the same centre, baseline and size, and cuts between the pages on the beat.</p>
+        <p className="lede">Matchcut makes a text match cut from any sentence. It finds each word in a headline on a different corner of the web, pins it to the same centre, baseline and size, and cuts between the pages on the beat.</p>
         <div className="cta">
           <CopyButton big tone="primary" text={INSTALL} label="Copy install command" where="install_hero" />
           <a className="pill ghost big" href={REPO_URL} target="_blank" rel="noopener" onClick={() => track('matchcut_github_clicked', {where: 'hero'})}>View on GitHub</a>

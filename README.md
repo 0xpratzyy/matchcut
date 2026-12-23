@@ -4,7 +4,7 @@
 
 <p align="center"><img src="demo/demo.gif" width="300" alt="Matchcut demo: 'Every launch film taken apart cut by cut', each word from a different real web page"></p>
 
-A free, open-source skill for [Claude Code](https://claude.com/claude-code). No API key, no account. Claude finds the
+A free, open-source text match cut generator: a skill for [Claude Code](https://claude.com/claude-code). No API key, no account. Claude finds the
 pages, a local headless browser captures them, the word is measured and locked in place, and you get an MP4 (9:16 and
 16:9), a `sources.md` that credits every page, and a contact sheet.
 

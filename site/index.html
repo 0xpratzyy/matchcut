@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Matchcut: every word from a different real page</title>
-    <meta name="description" content="A free, open-source Claude Code skill. Type a sentence and every word becomes a real page from a different corner of the web, locked to the same spot, cut on the beat." />
+    <title>Text match cut generator: free and open source · Matchcut</title>
+    <meta name="description" content="A free, open-source text match cut generator for Claude Code. Type a sentence and every word becomes a real page from a different corner of the web, locked to the same spot, cut on the beat." />
     <meta property="og:title" content="Matchcut" />
     <meta property="og:description" content="Every word from a different real page, locked to the same spot, cut on the beat. Free skill for Claude Code." />
     <meta property="og:image" content="/og.png" />
@@ -13,7 +13,20 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Same words as the hero in src/App.tsx, for readers without JavaScript; React replaces them on load. -->
+    <div id="root">
+      <main class="wrap">
+        <section class="hero">
+          <div>
+            <p class="kicker"><i></i> Free skill for Claude Code</p>
+            <h1>Every word, a different real page. <span>Locked to one spot.</span></h1>
+            <p class="lede">Matchcut makes a text match cut from any sentence. It finds each word in a headline on a different corner of the web, pins it to the same centre, baseline and size, and cuts between the pages on the beat. You get an MP4, a list of every page used and a contact sheet.</p>
+            <p class="fine">git clone https://github.com/0xpratzyy/matchcut ~/.claude/skills/matchcut</p>
+            <p class="fine">No API key. No account. MP4, sources.md and a contact sheet.</p>
+          </div>
+        </section>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
